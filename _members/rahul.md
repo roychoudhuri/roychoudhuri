@@ -6,7 +6,7 @@ tier: a
 picture: Rahul Roychoudhuri photograph.jpg
 email: rr257@cam.ac.uk
 tel: +44 1223 496315 
-pubmed_searchterm: roychoudhuri r [author]
+pubmed_searchterm: roychoudhuri r [author] NOT "correction"
 ---
 
 Rahul Roychoudhuri is a Professor of Cancer Immunology and Immunotherapy at the [University of Cambridge](www.cam.ac.uk) [Department of Pathology](www.path.cam.ac.uk), and Director of Studies in Pathology at [St Catherine's College](https://www.caths.cam.ac.uk/). He is Director (non-clinical) of the [CRUK Cambridge Centre](https://crukcambridgecentre.org.uk/) Training Programme and co-leads the [CRUK Cambridge Centre](https://crukcambridgecentre.org.uk/) Fundamental Cancer Biology Programme. 
